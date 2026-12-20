@@ -7,8 +7,8 @@
 > **Live Site:** [ipoupdate.onrender.com](https://ipoupdate.onrender.com/)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/01_home_hub_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/01_home_hub_light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/01_home_hub_light.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/01_home_hub_dark.png">
   <img alt="IPOUpdates homepage and live GMP board" src="assets/01_home_hub_light.png">
 </picture>
 
