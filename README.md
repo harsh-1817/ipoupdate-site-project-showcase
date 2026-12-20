@@ -4,7 +4,7 @@
 
 > **Private source code.** This repository is a public showcase containing documentation, architecture notes, and screenshots only. The production source code is kept private; happy to walk through the codebase, data model, and engineering decisions during interviews.
 >
-> **Live demo:** `[https://your-live-url.com]` *(Replace with your deployed URL)*
+> **Live demo:** [ipoupdate.onrender.com](https://ipoupdate.onrender.com/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/01_home_hub_dark.png">
@@ -135,8 +135,8 @@ Full-stack web development (Node.js, Express, REST API design) · MongoDB schema
 
 ## Author
 **Harsh Trivedi**  
-**MBA (Computer Management) | Data Analytics & Financial Markets**
+**MBA (Computer Management) | Data & Business Analytics & Financial Markets**
 
 **Certifications:** NISM Research Analyst (Series XV) · NISM Equity Derivatives (Series VIII)
 
-**GitHub:** [github.com/harsh-1817](https://github.com/harsh-1817) · **LinkedIn:** `[Your LinkedIn URL]` · **Email:** `[Your Email]`
+**GitHub:** [github.com/harsh-1817](https://github.com/harsh-1817) · **LinkedIn:** [harsh-trivedi-679657149](https://www.linkedin.com/in/harsh-trivedi-679657149/) · **Email:** [harshshivamtrivedi@gmail.com](mailto:harshshivamtrivedi@gmail.com)
