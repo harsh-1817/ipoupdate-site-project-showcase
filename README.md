@@ -1,10 +1,10 @@
-# Tracking Indian IPOs without the clutter, stale numbers, or manual chaos
+# Tracking Indian IPOs and IPO GMP
 
 **IPOUpdates** is a full-stack **Node.js, Express, and MongoDB** platform for Indian **Mainboard, SME, and DRHP** IPOs — combining a fast public tracker (live GMP board, intraday trend charts, 12-section detail pages, allotment links, and a profit calculator) with a private, role-protected editorial admin studio and staging pipeline.
 
 > **Private source code.** This repository is a public showcase containing documentation, architecture notes, and screenshots only. The production source code is kept private; happy to walk through the codebase, data model, and engineering decisions during interviews.
 >
-> **Live demo:** [ipoupdate.onrender.com](https://ipoupdate.onrender.com/)
+> **Live Site:** [ipoupdate.onrender.com](https://ipoupdate.onrender.com/)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/01_home_hub_dark.png">
